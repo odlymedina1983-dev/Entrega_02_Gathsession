@@ -1,8 +1,17 @@
 /*Variable*/
-
+$black-bkg: #2b2d38;
+$pink: #db2a6b;
+$color: #fff;
+$medium-gray: #95969c;
+$violet: #6e1fed;
+$cyan: #60d3d9;
+$mustard: #f4b840;
+$orange: #ff7e29;
+$gray-navigation: #ababab;
 
 /*   Fonts     */
-
+$font-main: "Noto Serif Georgian", serif; 
+$font-secondary: "Inter", sans-serif;
 /*mixin*/
 
 
@@ -12,4 +21,29 @@
   padding: 0;
   box-sizing: border-box;
 }
-
+body{
+  background-color: $black-bkg;
+  font-family: $font-main;
+}
+.body-wrapper{ 
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    height: 100vh;
+    &::before{
+    content:  '';
+    width: 50%;
+    height: 100%;    
+    background-color: $black-bkg;
+    position: absolute;
+    top: 15%;
+    right: 0%;
+    bottom: 0;
+    z-index: -1;
+    background-image: url(../img/texture-mossaic-bkg.png);
+    background-repeat: no-repeat;
+    background-size: 110%;
+    overflow-x: hidden;
+    }
+  }

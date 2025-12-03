@@ -6,4 +6,32 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+body {
+  background-color: #2b2d38;
+  font-family: "Noto Serif Georgian", serif;
+}
+
+.body-wrapper {
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  height: 100vh;
+}
+.body-wrapper::before {
+  content: "";
+  width: 50%;
+  height: 100%;
+  background-color: #2b2d38;
+  position: absolute;
+  top: 15%;
+  right: 0%;
+  bottom: 0;
+  z-index: -1;
+  background-image: url(../img/texture-mossaic-bkg.png);
+  background-repeat: no-repeat;
+  background-size: 110%;
+  overflow-x: hidden;
 }/*# sourceMappingURL=style.css.map */
