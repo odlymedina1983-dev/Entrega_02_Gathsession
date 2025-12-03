@@ -90,3 +90,50 @@ body{
     }
   }
 }
+.heroe-container{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  .heroe-right-column{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+    grid-template-rows: repeat(3, auto);   /* 3 filas ajustables*/
+    gap: 30px;
+    width: 660px;
+    height: 700px;
+    .card{
+      border-radius: 70px;
+      width: 200px;
+      position: relative;
+      img{
+        overflow: hidden;
+        position: absolute;
+        z-index: 10;
+      }
+    }
+    .card-violet{
+      grid-column: 1;
+      grid-row: span 2;
+      background-color: $violet;
+    }
+    .card-fuccia{
+      grid-column: 1;
+      grid-row: 3;
+      background-color: $pink;
+    }
+    .card-cyan{
+      grid-column: 2;
+      grid-row: 1;
+      background-color: $cyan;
+    }
+    .card-orange{
+      grid-column: 2;
+      grid-row: 2 /span 2;
+      background-color: $orange;
+    }
+    .card-mustard{
+      grid-column: 3;
+      grid-row: 1 /span 2;
+      background-color: $mustard;
+    }
+  }
+}

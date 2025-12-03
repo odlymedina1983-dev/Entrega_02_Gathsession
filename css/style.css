@@ -74,4 +74,52 @@ body {
 .header-main .container .navigation-container .navigation .navigation-ul li > a:hover::after {
   opacity: 1;
   width: 60%;
+}
+
+.heroe-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.heroe-container .heroe-right-column {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+  grid-template-rows: repeat(3, auto); /* 3 filas ajustables*/
+  gap: 30px;
+  width: 660px;
+  height: 700px;
+}
+.heroe-container .heroe-right-column .card {
+  border-radius: 70px;
+  width: 200px;
+  position: relative;
+}
+.heroe-container .heroe-right-column .card img {
+  overflow: hidden;
+  position: absolute;
+  z-index: 10;
+}
+.heroe-container .heroe-right-column .card-violet {
+  grid-column: 1;
+  grid-row: span 2;
+  background-color: #6e1fed;
+}
+.heroe-container .heroe-right-column .card-fuccia {
+  grid-column: 1;
+  grid-row: 3;
+  background-color: #db2a6b;
+}
+.heroe-container .heroe-right-column .card-cyan {
+  grid-column: 2;
+  grid-row: 1;
+  background-color: #60d3d9;
+}
+.heroe-container .heroe-right-column .card-orange {
+  grid-column: 2;
+  grid-row: 2/span 2;
+  background-color: #ff7e29;
+}
+.heroe-container .heroe-right-column .card-mustard {
+  grid-column: 3;
+  grid-row: 1/span 2;
+  background-color: #f4b840;
 }/*# sourceMappingURL=style.css.map */
