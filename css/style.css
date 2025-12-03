@@ -34,4 +34,44 @@ body {
   background-repeat: no-repeat;
   background-size: 110%;
   overflow-x: hidden;
+}
+
+.header-main {
+  margin-left: 100px;
+  width: 75vw;
+  margin-top: 20px;
+}
+.header-main .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-main .container .navigation-container .navigation .navigation-ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+.header-main .container .navigation-container .navigation .navigation-ul li > a {
+  color: #95969c;
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+  font-size: 1.2rem;
+  position: relative;
+}
+.header-main .container .navigation-container .navigation .navigation-ul li > a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-80%);
+  width: 75%;
+  height: 5px;
+  background-color: #ff3b73;
+  border-radius: 999px;
+  opacity: 0;
+  transition: opacity 0.25s ease, width 0.25s ease;
+}
+.header-main .container .navigation-container .navigation .navigation-ul li > a:hover::after {
+  opacity: 1;
+  width: 60%;
 }/*# sourceMappingURL=style.css.map */

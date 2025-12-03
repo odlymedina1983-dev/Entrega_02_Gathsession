@@ -47,3 +47,46 @@ body{
     overflow-x: hidden;
     }
   }
+.header-main{
+  margin-left: 100px;
+  width: 75vw;
+  margin-top: 20px;
+  .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .navigation-container{
+      .navigation{
+        .navigation-ul{
+          display: flex;
+          gap: 40px;
+          list-style: none;
+          li > a{
+            color: $medium-gray;
+            text-decoration: none;
+            font-family: $font-secondary;
+            font-size: 1.2rem;
+            position: relative;
+          }
+          li > a::after{
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: -10px;           
+            transform: translateX(-80%);
+            width: 75%;             
+            height: 5px;            
+            background-color: #ff3b73; 
+            border-radius: 999px;   
+            opacity: 0;             
+            transition: opacity .25s ease, width .25s ease;
+          }
+          li > a:hover::after{
+            opacity: 1;
+            width: 60%;
+          }
+        }
+      }
+    }
+  }
+}
